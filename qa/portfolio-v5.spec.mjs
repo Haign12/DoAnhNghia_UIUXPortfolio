@@ -102,7 +102,7 @@ test('recruiter essentials are concise, source-authored and ordered around work'
   expect(await page.locator('#navLinks a').allTextContents()).toEqual(['Experience', 'Work', 'Education', 'Contact']);
   expect(await page.locator('#hero').innerText().then(t=>t.split(/\s+/).length)).toBeLessThan(60);
   await expect(page.locator('#ai-workflow')).toContainText('I own the design decisions');
-  await expect(page.locator('#experience .experience-list').first().locator('article')).toHaveCount(3);
+  await expect(page.locator('#experience .experience-list').first().locator('article')).toHaveCount(4);
   await expect(page.locator('.resume-link')).toHaveAttribute('href','Do_Anh_Nghia_UIUXDesigner_CV.pdf');
 });
 

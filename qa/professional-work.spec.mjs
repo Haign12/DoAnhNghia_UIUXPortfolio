@@ -13,8 +13,8 @@ const seriousAxeViolations = async page => {
 test('professional work case stays grounded in verified employment scope', async ({ page }) => {
   const source = await fs.readFile('case-study-professional-work.html', 'utf8');
   for (const company of ['MangoAds', 'Tikera Technology', 'Trésor Solution']) expect(source).toContain(company);
-  expect(source).toContain('MangoAds · UI/UX Designer · Dec 2025 – Sep 2026');
-  expect(source).toContain('Tikera Technology · UI/UX Designer · Jan – Oct 2025');
+  expect(source).toContain('MangoAds · UI/UX Designer · Jan – Aug 2026');
+  expect(source).toContain('Tikera Technology · UI/UX Designer · Feb – Oct 2025');
   expect(source).toContain('Trésor Solution · Intern UI/UX Designer · Sep – Dec 2024');
   expect(source).toContain('Client artifacts and production metrics are not publicly available');
   expect(source).toContain('self-initiated projects');
