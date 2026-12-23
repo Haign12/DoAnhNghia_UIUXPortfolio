@@ -43,7 +43,7 @@
     'case-study-capital-place.html': { live:'https://capital-weld.vercel.app/', figma:'https://www.figma.com/design/E7hF6BmKkaNv2AsJlF9kIi/RedesignCapital?m=auto&t=LykADgxvJ62WCIu7-1', source:'https://github.com/Ngh1aa/Capital' },
     'case-study-lava.html': { live:'https://ngh1aa.github.io/Lava/', source:'https://github.com/Ngh1aa/Lava' },
     'case-study-aegis.html': { live:'https://ngh1aa.github.io/Aegis/', source:'https://github.com/Ngh1aa/Aegis' },
-    'case-study-vas-education.html': { live:'https://redesign-vas.vercel.app/', figma:'https://www.figma.com/design/E07BqE4X8apHhziPardmDG/RedesignVAS?m=auto&t=LykADgxvJ62WCIu7-1', source:'https://github.com/Ngh1aa/RedesignVAS' },
+    'case-study-aldermere.html': { live:'https://redesign-vas.vercel.app/', source:'https://github.com/Ngh1aa/RedesignVAS' },
     'case-study-qtsc.html': { live:'https://ngh1aa.github.io/QTSC/', source:'https://github.com/Ngh1aa/QTSC' },
     'case-study-violet-marketplace.html': { live:'https://violet-marketplace.vercel.app/', figma:'https://www.figma.com/design/tPghPU31brDIbky1M6MCCC/violet?t=LykADgxvJ62WCIu7-1', source:'https://github.com/Ngh1aa/VioletMarketplace' },
     'case-study-voltis.html': { live:'https://voltis-one.vercel.app/', figma:'https://www.figma.com/design/iS0ur2VbuhnLAfSHasnYgp/TRUST.vn---Layout-Website-Test---%C4%90%E1%BB%97-Anh-Ngh%C4%A9a?m=auto&t=LykADgxvJ62WCIu7-1', source:'https://github.com/Ngh1aa/Voltis' },

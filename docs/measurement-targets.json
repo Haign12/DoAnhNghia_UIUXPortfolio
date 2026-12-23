@@ -85,8 +85,8 @@
       "evidence_state": "PLANNED / NOT MEASURED"
     },
     {
-      "project": "VAS Education",
-      "surface": "case-study-vas-education.html",
+      "project": "Aldermere",
+      "surface": "case-study-aldermere.html",
       "target": "≥ 4/5 prospective-family participants find a fitting program/campus path and identify the admissions next step",
       "metric": "Findability · path completion · decision confidence",
       "baseline": "Needs first usability benchmark",

@@ -158,7 +158,7 @@
       ]
     },
     {
-      "project": "VAS Education",
+      "project": "Aldermere",
       "signals": [
         "Content strategy",
         "Decision journey",
@@ -168,9 +168,8 @@
       "placement_family": "before-links",
       "proof_links": [
         "https://redesign-vas.vercel.app/",
-        "case-study-vas-education.html",
-        "https://redesign-vas.vercel.app/",
-        "https://www.figma.com/design/E07BqE4X8apHhziPardmDG/RedesignVAS?m=auto&amp;t=LykADgxvJ62WCIu7-1"
+        "case-study-aldermere.html",
+        "https://redesign-vas.vercel.app/"
       ]
     },
     {

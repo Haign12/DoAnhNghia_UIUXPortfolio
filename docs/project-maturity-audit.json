@@ -143,14 +143,14 @@
       ]
     },
     {
-      "project": "VAS Education",
-      "surface": "case-study-vas-education.html",
+      "project": "Aldermere",
+      "surface": "case-study-aldermere.html",
       "artifact_maturity_level": 4,
       "role": "UI/UX Designer",
-      "mode": "Independent redesign",
+      "mode": "Self-initiated concept",
       "scope": "Content strategy · enrollment journey",
       "complexity": "Programs + campuses + admissions",
-      "public_evidence": "Case · Live · Figma",
+      "public_evidence": "Case · Live · Source",
       "remaining_gaps": [
         "BUSINESS_CONTEXT_NEEDS_EXPLICIT_FRAME",
         "DIRECT_USER_VALIDATION_NOT_RUN"

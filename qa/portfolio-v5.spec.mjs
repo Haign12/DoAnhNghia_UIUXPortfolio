@@ -65,7 +65,7 @@ const criticalCaseStudies = [
   { path: 'case-study-flux.html', heading: 'Flux' },
   { path: 'case-study-access.html', heading: 'ACCESS' },
   { path: 'case-study-atelier.html', heading: 'Atelier' },
-  { path: 'case-study-vas-education.html', heading: 'VAS Education' },
+  { path: 'case-study-aldermere.html', heading: 'Aldermere' },
   { path: 'case-study-violet-marketplace.html', heading: 'Violet Marketplace' },
   { path: 'case-study-cennext.html', heading: 'CENNEXT' },
   { path: 'case-study-voltis.html', heading: 'VOLTIS' },
@@ -354,7 +354,7 @@ test('case studies lead to their own evidence section without an injected summar
 });
 
 test('each listed project case appears in exactly one classified catalog entry', async ({page})=>{
-  const unlisted = new Set(['case-study-professional-work.html', 'case-study-docflow-ai.html', 'case-study-uiux-factory.html']);
+  const unlisted = new Set(['case-study-professional-work.html', 'case-study-docflow-ai.html', 'case-study-uiux-factory.html', 'case-study-vas-education.html']); // the last one only redirects to Aldermere
   const expected=(await fs.readdir('.')).filter(file=>/^case-study-.*\.html$/.test(file)&&!unlisted.has(file)).sort();
   await page.goto(baseURL);
   const actual=await page.locator('.index-card [data-artifact-kind="case"]').evaluateAll(links=>links.map(a=>a.getAttribute('href')).sort());
@@ -364,7 +364,7 @@ test('each listed project case appears in exactly one classified catalog entry',
   expect(industries.every(Boolean)).toBe(true);
   expect(new Set(industries).size).toBe(10);
   await expect(page.locator('#work [data-project="sentry"][data-category="fintech"]')).toHaveCount(1);
-  await expect(page.locator('#more-work [data-project="vas-education"][data-category="education"]')).toHaveCount(1);
+  await expect(page.locator('#more-work [data-project="aldermere"][data-category="education"]')).toHaveCount(1);
   await expect(page.locator('#filterStatus')).toHaveText('13 projects in 10 industries');
   await expect(page.locator('.project-slot')).toHaveCount(0); // the staggered collage replaced the filler slot
   for(const card of await page.locator('.index-card').all()) {

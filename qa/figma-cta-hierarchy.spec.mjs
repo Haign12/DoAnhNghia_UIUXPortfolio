@@ -159,9 +159,10 @@ test('evidence deep links open the audit below the sticky navigation', async ({ 
 test('shared artifact actions stay compact across all case pages on mobile', async ({ page }) => {
   test.setTimeout(90000);
   await page.setViewportSize({ width: 390, height: 844 });
-  const routes = (await fs.readdir('.')).filter(name => /^case-study-.*\.html$/.test(name));
+  const routes = (await fs.readdir('.')).filter(name => name !== "case-study-vas-education.html" && /^case-study-.*\.html$/.test(name));
   let checked = 0;
   for (const route of routes) {
+    if (route === 'case-study-vas-education.html') continue; // redirects to Aldermere
     await page.goto(`${baseURL}/${route}`, { waitUntil: 'domcontentloaded' });
     const component = page.locator('.case-hero-actions.case-artifact-actions').first();
     if (!await component.count()) continue;
